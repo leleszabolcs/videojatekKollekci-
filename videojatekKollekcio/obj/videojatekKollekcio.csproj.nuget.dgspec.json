@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\zolta\\source\\repos\\videojatekKollekcio\\videojatekKollekcio\\videojatekKollekcio.csproj": {}
+    "S:\\13\\Asztalialk\\09.08\\#2\\videojatekKollekcio_reszlet\\videojatekKollekcio\\videojatekKollekcio.csproj": {}
   },
   "projects": {
-    "C:\\Users\\zolta\\source\\repos\\videojatekKollekcio\\videojatekKollekcio\\videojatekKollekcio.csproj": {
+    "S:\\13\\Asztalialk\\09.08\\#2\\videojatekKollekcio_reszlet\\videojatekKollekcio\\videojatekKollekcio.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\zolta\\source\\repos\\videojatekKollekcio\\videojatekKollekcio\\videojatekKollekcio.csproj",
+        "projectUniqueName": "S:\\13\\Asztalialk\\09.08\\#2\\videojatekKollekcio_reszlet\\videojatekKollekcio\\videojatekKollekcio.csproj",
         "projectName": "videojatekKollekcio",
-        "projectPath": "C:\\Users\\zolta\\source\\repos\\videojatekKollekcio\\videojatekKollekcio\\videojatekKollekcio.csproj",
-        "packagesPath": "C:\\Users\\zolta\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\zolta\\source\\repos\\videojatekKollekcio\\videojatekKollekcio\\obj\\",
+        "projectPath": "S:\\13\\Asztalialk\\09.08\\#2\\videojatekKollekcio_reszlet\\videojatekKollekcio\\videojatekKollekcio.csproj",
+        "packagesPath": "C:\\Users\\leleszabolcs\\.nuget\\packages\\",
+        "outputPath": "S:\\13\\Asztalialk\\09.08\\#2\\videojatekKollekcio_reszlet\\videojatekKollekcio\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\zolta\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\leleszabolcs\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.200"
       },
       "frameworks": {
         "net8.0-windows7.0": {
@@ -68,7 +68,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

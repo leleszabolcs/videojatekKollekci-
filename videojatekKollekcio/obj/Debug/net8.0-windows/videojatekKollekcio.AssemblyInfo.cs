@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("videojatekKollekcio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4dc7ff013ed3d0c80889338869e6d7b886ff3235")]
 [assembly: System.Reflection.AssemblyProductAttribute("videojatekKollekcio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("videojatekKollekcio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
